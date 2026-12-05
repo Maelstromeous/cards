@@ -36,7 +36,7 @@
     "@eslint/js": "^10.0.1",
     "@nestjs/cli": "^12.0.15",
     "@nestjs/schematics": "^12.0.16",
-    "@nestjs/testing": "^12.6.0",
+    "@nestjs/testing": "^12.6.3",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.7",
     "@types/supertest": "^7.2.1",
